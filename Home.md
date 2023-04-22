@@ -9,7 +9,15 @@ Results were obtained in different settings identified by a suffix, e.g. `Comple
 
 ## Similar games
 
--   for each game, find [the 10 most similar games](Benchmark-top100) based on vertical store banners,
+For each game, find the 10 most similar games based on vertical store banners:
+-   [ComplexB16](Benchmark-top100-ComplexB16)
+-   [ComplexB8](Benchmark-top100-ComplexB8)
+-   [ComplexS16](Benchmark-top100-ComplexS16)
+-   [ComplexS8](Benchmark-top100-ComplexS8)
+-   [SimpleB16](Benchmark-top100-SimpleB16)
+-   [SimpleB8](Benchmark-top100-SimpleB8)
+-   [SimpleS16](Benchmark-top100-SimpleS16)
+-   [SimpleS8](Benchmark-top100-SimpleS8)
 
 ## Unique games
 
