@@ -1,3 +1,5 @@
+Elapsed time: 0.10 s
+
 Query:
 
 [<img alt="Counter-Strike" src="https://steamcdn-a.akamaihd.net/steam/apps/10/library_600x900.jpg" width="150">](https://store.steampowered.com/app/10)
@@ -7,7 +9,7 @@ Query:
 
 [<img alt="World War I" src="https://steamcdn-a.akamaihd.net/steam/apps/361380/library_600x900.jpg" width="150">](https://store.steampowered.com/app/361380)[<img alt="Counter-Strike: Condition Zero" src="https://steamcdn-a.akamaihd.net/steam/apps/80/library_600x900.jpg" width="150">](https://store.steampowered.com/app/80)[<img alt="Tiny Troopers" src="https://steamcdn-a.akamaihd.net/steam/apps/216110/library_600x900.jpg" width="150">](https://store.steampowered.com/app/216110)[<img alt="Uprising 2: Lead and Destroy" src="https://steamcdn-a.akamaihd.net/steam/apps/514050/library_600x900.jpg" width="150">](https://store.steampowered.com/app/514050)[<img alt="Half-Life: Source" src="https://steamcdn-a.akamaihd.net/steam/apps/280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/280)
 
-Elapsed time: 0.09 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -29,7 +31,7 @@ Query:
 
 [<img alt="Condition Red" src="https://steamcdn-a.akamaihd.net/steam/apps/974860/library_600x900.jpg" width="150">](https://store.steampowered.com/app/974860)[<img alt="Critical Damage" src="https://steamcdn-a.akamaihd.net/steam/apps/1482610/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1482610)[<img alt="Rogue Stormers" src="https://steamcdn-a.akamaihd.net/steam/apps/299480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/299480)[<img alt="Dark Treasury" src="https://steamcdn-a.akamaihd.net/steam/apps/1522630/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1522630)[<img alt="Ember" src="https://steamcdn-a.akamaihd.net/steam/apps/339580/library_600x900.jpg" width="150">](https://store.steampowered.com/app/339580)
 
-Elapsed time: 0.09 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -40,7 +42,7 @@ Query:
 
 [<img alt="Dirty Bomb®" src="https://steamcdn-a.akamaihd.net/steam/apps/333930/library_600x900.jpg" width="150">](https://store.steampowered.com/app/333930)[<img alt="Half-Life Deathmatch: Source" src="https://steamcdn-a.akamaihd.net/steam/apps/360/library_600x900.jpg" width="150">](https://store.steampowered.com/app/360)[<img alt="Counter-Strike: Source" src="https://steamcdn-a.akamaihd.net/steam/apps/240/library_600x900.jpg" width="150">](https://store.steampowered.com/app/240)[<img alt="Heavy Fire: Afghanistan" src="https://steamcdn-a.akamaihd.net/steam/apps/305980/library_600x900.jpg" width="150">](https://store.steampowered.com/app/305980)[<img alt="Tiny Troopers" src="https://steamcdn-a.akamaihd.net/steam/apps/216110/library_600x900.jpg" width="150">](https://store.steampowered.com/app/216110)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -51,7 +53,7 @@ Query:
 
 [<img alt="EQUALINE" src="https://steamcdn-a.akamaihd.net/steam/apps/1492420/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1492420)[<img alt="Lumexa" src="https://steamcdn-a.akamaihd.net/steam/apps/1533080/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1533080)[<img alt="Rubber Ducky and the Rainbow Gun" src="https://steamcdn-a.akamaihd.net/steam/apps/416550/library_600x900.jpg" width="150">](https://store.steampowered.com/app/416550)[<img alt="FLYING SHOT" src="https://steamcdn-a.akamaihd.net/steam/apps/1206920/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1206920)[<img alt="BAX" src="https://steamcdn-a.akamaihd.net/steam/apps/1064590/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1064590)
 
-Elapsed time: 0.08 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -62,7 +64,7 @@ Query:
 
 [<img alt="The Survivor" src="https://steamcdn-a.akamaihd.net/steam/apps/356030/library_600x900.jpg" width="150">](https://store.steampowered.com/app/356030)[<img alt="Quern - Undying Thoughts" src="https://steamcdn-a.akamaihd.net/steam/apps/512790/library_600x900.jpg" width="150">](https://store.steampowered.com/app/512790)[<img alt="Why It's Empty Here: The Game" src="https://steamcdn-a.akamaihd.net/steam/apps/1569290/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1569290)[<img alt="Dread Templar" src="https://steamcdn-a.akamaihd.net/steam/apps/1334730/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1334730)[<img alt="Anime Nazi Biohazard" src="https://steamcdn-a.akamaihd.net/steam/apps/1373870/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1373870)
 
-Elapsed time: 0.03 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -73,7 +75,7 @@ Query:
 
 [<img alt="Deus Ex: The Fall" src="https://steamcdn-a.akamaihd.net/steam/apps/258180/library_600x900.jpg" width="150">](https://store.steampowered.com/app/258180)[<img alt="Recon Control" src="https://steamcdn-a.akamaihd.net/steam/apps/1491510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1491510)[<img alt="Day of Defeat" src="https://steamcdn-a.akamaihd.net/steam/apps/30/library_600x900.jpg" width="150">](https://store.steampowered.com/app/30)[<img alt="Bladestar" src="https://steamcdn-a.akamaihd.net/steam/apps/424760/library_600x900.jpg" width="150">](https://store.steampowered.com/app/424760)[<img alt="Uprising 2: Lead and Destroy" src="https://steamcdn-a.akamaihd.net/steam/apps/514050/library_600x900.jpg" width="150">](https://store.steampowered.com/app/514050)
 
-Elapsed time: 0.11 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -84,7 +86,7 @@ Query:
 
 [<img alt="EMERGENCY 20" src="https://steamcdn-a.akamaihd.net/steam/apps/735280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/735280)[<img alt="Zombie Apocalypse: Escape The Undead City" src="https://steamcdn-a.akamaihd.net/steam/apps/492490/library_600x900.jpg" width="150">](https://store.steampowered.com/app/492490)[<img alt="Emergency 2013" src="https://steamcdn-a.akamaihd.net/steam/apps/222820/library_600x900.jpg" width="150">](https://store.steampowered.com/app/222820)[<img alt="Commandos 2 - HD Remaster" src="https://steamcdn-a.akamaihd.net/steam/apps/1100410/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1100410)[<img alt="NASCAR Heat 5" src="https://steamcdn-a.akamaihd.net/steam/apps/1265860/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1265860)
 
-Elapsed time: 0.07 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -95,7 +97,7 @@ Query:
 
 [<img alt="Half-Life Deathmatch: Source" src="https://steamcdn-a.akamaihd.net/steam/apps/360/library_600x900.jpg" width="150">](https://store.steampowered.com/app/360)[<img alt="Robin Hood: The Legend of Sherwood" src="https://steamcdn-a.akamaihd.net/steam/apps/46560/library_600x900.jpg" width="150">](https://store.steampowered.com/app/46560)[<img alt="Alien Simulator" src="https://steamcdn-a.akamaihd.net/steam/apps/1160730/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1160730)[<img alt="The Dark Side of the Moon" src="https://steamcdn-a.akamaihd.net/steam/apps/1525770/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1525770)[<img alt="D4: Dark Dreams Don’t Die -Season One-" src="https://steamcdn-a.akamaihd.net/steam/apps/358090/library_600x900.jpg" width="150">](https://store.steampowered.com/app/358090)
 
-Elapsed time: 0.03 s
+Elapsed time: 0.07 s
 
 Query:
 
@@ -106,7 +108,7 @@ Query:
 
 [<img alt="Liquidator" src="https://steamcdn-a.akamaihd.net/steam/apps/716890/library_600x900.jpg" width="150">](https://store.steampowered.com/app/716890)[<img alt="Chronostorm: Siberian Border" src="https://steamcdn-a.akamaihd.net/steam/apps/361890/library_600x900.jpg" width="150">](https://store.steampowered.com/app/361890)[<img alt="Mediterranean Assault: 1943" src="https://steamcdn-a.akamaihd.net/steam/apps/1488170/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1488170)[<img alt="Sniper Elite VR" src="https://steamcdn-a.akamaihd.net/steam/apps/752480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/752480)[<img alt="A.V.A" src="https://steamcdn-a.akamaihd.net/steam/apps/1473480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1473480)
 
-Elapsed time: 0.11 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -117,7 +119,7 @@ Query:
 
 [<img alt="Dissolution" src="https://steamcdn-a.akamaihd.net/steam/apps/920470/library_600x900.jpg" width="150">](https://store.steampowered.com/app/920470)[<img alt="BONEWORKS" src="https://steamcdn-a.akamaihd.net/steam/apps/823500/library_600x900.jpg" width="150">](https://store.steampowered.com/app/823500)[<img alt="Battle Blocks" src="https://steamcdn-a.akamaihd.net/steam/apps/1389690/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1389690)[<img alt="Lust from Beyond: Prologue" src="https://steamcdn-a.akamaihd.net/steam/apps/1170820/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1170820)[<img alt="Dark Stone: The Lightseeker" src="https://steamcdn-a.akamaihd.net/steam/apps/1383510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1383510)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -128,7 +130,7 @@ Query:
 
 [<img alt="Worlds Collide" src="https://steamcdn-a.akamaihd.net/steam/apps/968730/library_600x900.jpg" width="150">](https://store.steampowered.com/app/968730)[<img alt="Mortem: Fallen Kingdom" src="https://steamcdn-a.akamaihd.net/steam/apps/1442850/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1442850)[<img alt="A Game of Thrones: The Board Game - Digital Edition" src="https://steamcdn-a.akamaihd.net/steam/apps/1075190/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1075190)[<img alt="Kingslayer Tactics" src="https://steamcdn-a.akamaihd.net/steam/apps/1054820/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1054820)[<img alt="Magic Chess Online" src="https://steamcdn-a.akamaihd.net/steam/apps/1366740/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1366740)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -139,7 +141,7 @@ Query:
 
 [<img alt="The Walking Dead: A New Frontier" src="https://steamcdn-a.akamaihd.net/steam/apps/536220/library_600x900.jpg" width="150">](https://store.steampowered.com/app/536220)[<img alt="White Noise Online" src="https://steamcdn-a.akamaihd.net/steam/apps/293860/library_600x900.jpg" width="150">](https://store.steampowered.com/app/293860)[<img alt="Interrogation: You will be deceived" src="https://steamcdn-a.akamaihd.net/steam/apps/1016770/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1016770)[<img alt="Ticket to Ride" src="https://steamcdn-a.akamaihd.net/steam/apps/108200/library_600x900.jpg" width="150">](https://store.steampowered.com/app/108200)[<img alt="Men of War: Condemned Heroes" src="https://steamcdn-a.akamaihd.net/steam/apps/204860/library_600x900.jpg" width="150">](https://store.steampowered.com/app/204860)
 
-Elapsed time: 0.07 s
+Elapsed time: 0.08 s
 
 Query:
 
@@ -150,7 +152,7 @@ Query:
 
 [<img alt="Arrow" src="https://steamcdn-a.akamaihd.net/steam/apps/1190180/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1190180)[<img alt="NUI" src="https://steamcdn-a.akamaihd.net/steam/apps/1399380/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1399380)[<img alt="REVISITOR" src="https://steamcdn-a.akamaihd.net/steam/apps/1475440/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1475440)[<img alt="Nice Jumper" src="https://steamcdn-a.akamaihd.net/steam/apps/1128480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1128480)[<img alt="Match Solitaire" src="https://steamcdn-a.akamaihd.net/steam/apps/1165740/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1165740)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.04 s
 
 Query:
 
@@ -161,7 +163,7 @@ Query:
 
 [<img alt="Battle Bears 1: Zombies" src="https://steamcdn-a.akamaihd.net/steam/apps/1487460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1487460)[<img alt="Mace and Grace: action fight blood fitness arcade" src="https://steamcdn-a.akamaihd.net/steam/apps/1041690/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1041690)[<img alt="Atlantis Royale" src="https://steamcdn-a.akamaihd.net/steam/apps/1073130/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1073130)[<img alt="Mass Effect 2 (2010)" src="https://steamcdn-a.akamaihd.net/steam/apps/24980/library_600x900.jpg" width="150">](https://store.steampowered.com/app/24980)[<img alt="James Peris: Sin licencia ni control - Edición definitiva" src="https://steamcdn-a.akamaihd.net/steam/apps/1243010/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1243010)
 
-Elapsed time: 0.03 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -172,7 +174,7 @@ Query:
 
 [<img alt="Horns of Fear" src="https://steamcdn-a.akamaihd.net/steam/apps/720940/library_600x900.jpg" width="150">](https://store.steampowered.com/app/720940)[<img alt="Omikron: The Nomad Soul" src="https://steamcdn-a.akamaihd.net/steam/apps/243000/library_600x900.jpg" width="150">](https://store.steampowered.com/app/243000)[<img alt="Smelted Kin" src="https://steamcdn-a.akamaihd.net/steam/apps/1316060/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1316060)[<img alt="Fight or Flight" src="https://steamcdn-a.akamaihd.net/steam/apps/775620/library_600x900.jpg" width="150">](https://store.steampowered.com/app/775620)[<img alt="Zombie Parking" src="https://steamcdn-a.akamaihd.net/steam/apps/449090/library_600x900.jpg" width="150">](https://store.steampowered.com/app/449090)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -183,7 +185,7 @@ Query:
 
 [<img alt="穿越联盟" src="https://steamcdn-a.akamaihd.net/steam/apps/1289050/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1289050)[<img alt="Ymir" src="https://steamcdn-a.akamaihd.net/steam/apps/378360/library_600x900.jpg" width="150">](https://store.steampowered.com/app/378360)[<img alt="Tanzia" src="https://steamcdn-a.akamaihd.net/steam/apps/369700/library_600x900.jpg" width="150">](https://store.steampowered.com/app/369700)[<img alt="Braveland" src="https://steamcdn-a.akamaihd.net/steam/apps/285800/library_600x900.jpg" width="150">](https://store.steampowered.com/app/285800)[<img alt="ASDZ" src="https://steamcdn-a.akamaihd.net/steam/apps/1273470/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1273470)
 
-Elapsed time: 0.08 s
+Elapsed time: 0.07 s
 
 Query:
 
@@ -194,7 +196,7 @@ Query:
 
 [<img alt="Time Break 2121" src="https://steamcdn-a.akamaihd.net/steam/apps/1121490/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1121490)[<img alt="Return to Earth" src="https://steamcdn-a.akamaihd.net/steam/apps/1135750/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1135750)[<img alt="Strike Suit Zero: Director's Cut" src="https://steamcdn-a.akamaihd.net/steam/apps/288370/library_600x900.jpg" width="150">](https://store.steampowered.com/app/288370)[<img alt="3000th Duel" src="https://steamcdn-a.akamaihd.net/steam/apps/1098080/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1098080)[<img alt="Ultimate Booster Experience" src="https://steamcdn-a.akamaihd.net/steam/apps/499620/library_600x900.jpg" width="150">](https://store.steampowered.com/app/499620)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.05 s
 
 Query:
 
@@ -205,7 +207,7 @@ Query:
 
 [<img alt="Lords of the Black Sun" src="https://steamcdn-a.akamaihd.net/steam/apps/246940/library_600x900.jpg" width="150">](https://store.steampowered.com/app/246940)[<img alt="Espire 1: VR Operative" src="https://steamcdn-a.akamaihd.net/steam/apps/669290/library_600x900.jpg" width="150">](https://store.steampowered.com/app/669290)[<img alt="Who Killed Mr. White?" src="https://steamcdn-a.akamaihd.net/steam/apps/1502400/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1502400)[<img alt="Gunjack" src="https://steamcdn-a.akamaihd.net/steam/apps/410570/library_600x900.jpg" width="150">](https://store.steampowered.com/app/410570)[<img alt="The Roc 大鹏" src="https://steamcdn-a.akamaihd.net/steam/apps/1389900/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1389900)
 
-Elapsed time: 0.02 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -216,7 +218,7 @@ Query:
 
 [<img alt="ISLANDS: Non-Places" src="https://steamcdn-a.akamaihd.net/steam/apps/540510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/540510)[<img alt="Text Twisted Pro" src="https://steamcdn-a.akamaihd.net/steam/apps/1476890/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1476890)[<img alt="You Are A Bird" src="https://steamcdn-a.akamaihd.net/steam/apps/1233230/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1233230)[<img alt="Sparkle 3 Genesis" src="https://steamcdn-a.akamaihd.net/steam/apps/361190/library_600x900.jpg" width="150">](https://store.steampowered.com/app/361190)[<img alt="Submersed" src="https://steamcdn-a.akamaihd.net/steam/apps/1210060/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1210060)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.09 s
 
 Query:
 
@@ -227,7 +229,7 @@ Query:
 
 [<img alt="World of Warships" src="https://steamcdn-a.akamaihd.net/steam/apps/552990/library_600x900.jpg" width="150">](https://store.steampowered.com/app/552990)[<img alt="Nancy Drew®: Trail of the Twister" src="https://steamcdn-a.akamaihd.net/steam/apps/42230/library_600x900.jpg" width="150">](https://store.steampowered.com/app/42230)[<img alt="Farthest Frontier" src="https://steamcdn-a.akamaihd.net/steam/apps/1044720/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1044720)[<img alt="The Elder Scrolls Online - Greymoor" src="https://steamcdn-a.akamaihd.net/steam/apps/1205430/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1205430)[<img alt="Fabled Lands" src="https://steamcdn-a.akamaihd.net/steam/apps/1299620/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1299620)
 
-Elapsed time: 0.05 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -238,10 +240,7 @@ Query:
 
 [<img alt="DESOLATE" src="https://steamcdn-a.akamaihd.net/steam/apps/671510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/671510)[<img alt="Dustwind" src="https://steamcdn-a.akamaihd.net/steam/apps/600460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/600460)[<img alt="OUTRIDERS" src="https://steamcdn-a.akamaihd.net/steam/apps/680420/library_600x900.jpg" width="150">](https://store.steampowered.com/app/680420)[<img alt="Farlight Explorers" src="https://steamcdn-a.akamaihd.net/steam/apps/352430/library_600x900.jpg" width="150">](https://store.steampowered.com/app/352430)[<img alt="Life is Feudal: MMO" src="https://steamcdn-a.akamaihd.net/steam/apps/700030/library_600x900.jpg" width="150">](https://store.steampowered.com/app/700030)
 
-
-Downloading banner for appID=44350 from https://steamcdn-a.akamaihd.net/steam/apps/44350/library_600x900.jpg
-Saving image content to data/resized_vertical_steam_banners/44350.jpg
-Elapsed time: 0.10 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -252,7 +251,7 @@ Query:
 
 [<img alt="Touhou: Dreaming Butterfly | 东方蝶梦志" src="https://steamcdn-a.akamaihd.net/steam/apps/941410/library_600x900.jpg" width="150">](https://store.steampowered.com/app/941410)[<img alt="Redout: Enhanced Edition" src="https://steamcdn-a.akamaihd.net/steam/apps/517710/library_600x900.jpg" width="150">](https://store.steampowered.com/app/517710)[<img alt="Pistol Dancer" src="https://steamcdn-a.akamaihd.net/steam/apps/1274730/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1274730)[<img alt="Caromble!" src="https://steamcdn-a.akamaihd.net/steam/apps/347660/library_600x900.jpg" width="150">](https://store.steampowered.com/app/347660)[<img alt="AI War 2" src="https://steamcdn-a.akamaihd.net/steam/apps/573410/library_600x900.jpg" width="150">](https://store.steampowered.com/app/573410)
 
-Elapsed time: 0.08 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -263,10 +262,7 @@ Query:
 
 [<img alt="Borderlands Game of the Year Enhanced" src="https://steamcdn-a.akamaihd.net/steam/apps/729040/library_600x900.jpg" width="150">](https://store.steampowered.com/app/729040)[<img alt="Command & Conquer: Red Alert 3" src="https://steamcdn-a.akamaihd.net/steam/apps/17480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/17480)[<img alt="Dead Island Retro Revenge" src="https://steamcdn-a.akamaihd.net/steam/apps/337360/library_600x900.jpg" width="150">](https://store.steampowered.com/app/337360)[<img alt="Antiquia Lost" src="https://steamcdn-a.akamaihd.net/steam/apps/648640/library_600x900.jpg" width="150">](https://store.steampowered.com/app/648640)[<img alt="Swords and Soldiers 2 Shawarmageddon" src="https://steamcdn-a.akamaihd.net/steam/apps/703880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/703880)
 
-
-Downloading banner for appID=72850 from https://steamcdn-a.akamaihd.net/steam/apps/72850/library_600x900.jpg
-Saving image content to data/resized_vertical_steam_banners/72850.jpg
-Elapsed time: 0.10 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -277,7 +273,7 @@ Query:
 
 [<img alt="WolfTeam: Classic" src="https://steamcdn-a.akamaihd.net/steam/apps/1287290/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1287290)[<img alt="Daymare: 1994 Sandcastle" src="https://steamcdn-a.akamaihd.net/steam/apps/1530470/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1530470)[<img alt="Blackguards 2" src="https://steamcdn-a.akamaihd.net/steam/apps/314830/library_600x900.jpg" width="150">](https://store.steampowered.com/app/314830)[<img alt="Demon Skin" src="https://steamcdn-a.akamaihd.net/steam/apps/1522140/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1522140)[<img alt="Batman™: Arkham Knight" src="https://steamcdn-a.akamaihd.net/steam/apps/208650/library_600x900.jpg" width="150">](https://store.steampowered.com/app/208650)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -288,7 +284,7 @@ Query:
 
 [<img alt="Cargo! The Quest for Gravity" src="https://steamcdn-a.akamaihd.net/steam/apps/41740/library_600x900.jpg" width="150">](https://store.steampowered.com/app/41740)[<img alt="Heavy Metal Machines" src="https://steamcdn-a.akamaihd.net/steam/apps/331360/library_600x900.jpg" width="150">](https://store.steampowered.com/app/331360)[<img alt="Clash: Mutants Vs Pirates" src="https://steamcdn-a.akamaihd.net/steam/apps/822710/library_600x900.jpg" width="150">](https://store.steampowered.com/app/822710)[<img alt="Clive 'N' Wrench" src="https://steamcdn-a.akamaihd.net/steam/apps/1094720/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1094720)[<img alt="Harvest Moon: Mad Dash" src="https://steamcdn-a.akamaihd.net/steam/apps/1048020/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1048020)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.09 s
 
 Query:
 
@@ -299,7 +295,7 @@ Query:
 
 [<img alt="Puzzle Kingdoms" src="https://steamcdn-a.akamaihd.net/steam/apps/23700/library_600x900.jpg" width="150">](https://store.steampowered.com/app/23700)[<img alt="Trine 2: Complete Story" src="https://steamcdn-a.akamaihd.net/steam/apps/35720/library_600x900.jpg" width="150">](https://store.steampowered.com/app/35720)[<img alt="Orcs Must Die! 2" src="https://steamcdn-a.akamaihd.net/steam/apps/201790/library_600x900.jpg" width="150">](https://store.steampowered.com/app/201790)[<img alt="Chronicon" src="https://steamcdn-a.akamaihd.net/steam/apps/375480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/375480)[<img alt="Orbit Outlaws" src="https://steamcdn-a.akamaihd.net/steam/apps/1319100/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1319100)
 
-Elapsed time: 0.09 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -321,7 +317,7 @@ Query:
 
 [<img alt="Dark Moon" src="https://steamcdn-a.akamaihd.net/steam/apps/1105330/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1105330)[<img alt="Fear The Wolves" src="https://steamcdn-a.akamaihd.net/steam/apps/819500/library_600x900.jpg" width="150">](https://store.steampowered.com/app/819500)[<img alt="Call of Duty: World at War" src="https://steamcdn-a.akamaihd.net/steam/apps/10090/library_600x900.jpg" width="150">](https://store.steampowered.com/app/10090)[<img alt="BATTALION 1944" src="https://steamcdn-a.akamaihd.net/steam/apps/489940/library_600x900.jpg" width="150">](https://store.steampowered.com/app/489940)[<img alt="DESOLATE" src="https://steamcdn-a.akamaihd.net/steam/apps/671510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/671510)
 
-Elapsed time: 0.11 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -332,7 +328,7 @@ Query:
 
 [<img alt="Dungeon Hunter 5" src="https://steamcdn-a.akamaihd.net/steam/apps/982510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/982510)[<img alt="Mass Effect™ Legendary Edition" src="https://steamcdn-a.akamaihd.net/steam/apps/1328670/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1328670)[<img alt="Metal: Hellsinger" src="https://steamcdn-a.akamaihd.net/steam/apps/1061910/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1061910)[<img alt="Neverwinter" src="https://steamcdn-a.akamaihd.net/steam/apps/109600/library_600x900.jpg" width="150">](https://store.steampowered.com/app/109600)[<img alt="Outcast 1.1" src="https://steamcdn-a.akamaihd.net/steam/apps/336610/library_600x900.jpg" width="150">](https://store.steampowered.com/app/336610)
 
-Elapsed time: 0.07 s
+Elapsed time: 0.09 s
 
 Query:
 
@@ -343,7 +339,7 @@ Query:
 
 [<img alt="Love Me Forever" src="https://steamcdn-a.akamaihd.net/steam/apps/1192540/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1192540)[<img alt="匠人物语Craftsman story" src="https://steamcdn-a.akamaihd.net/steam/apps/1280270/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1280270)[<img alt="Strip Card Duel" src="https://steamcdn-a.akamaihd.net/steam/apps/1255320/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1255320)[<img alt="Group Project Simulator" src="https://steamcdn-a.akamaihd.net/steam/apps/1267330/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1267330)[<img alt="Super Hyperactive Ninja" src="https://steamcdn-a.akamaihd.net/steam/apps/743330/library_600x900.jpg" width="150">](https://store.steampowered.com/app/743330)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.08 s
 
 Query:
 
@@ -354,7 +350,7 @@ Query:
 
 [<img alt="Threshold: Tech vs Magic" src="https://steamcdn-a.akamaihd.net/steam/apps/1004470/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1004470)[<img alt="Warhammer: Chaos And Conquest" src="https://steamcdn-a.akamaihd.net/steam/apps/1144170/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1144170)[<img alt="Umbrella Corps" src="https://steamcdn-a.akamaihd.net/steam/apps/390340/library_600x900.jpg" width="150">](https://store.steampowered.com/app/390340)[<img alt="Story of a Gladiator" src="https://steamcdn-a.akamaihd.net/steam/apps/848060/library_600x900.jpg" width="150">](https://store.steampowered.com/app/848060)[<img alt="Condition Red" src="https://steamcdn-a.akamaihd.net/steam/apps/974860/library_600x900.jpg" width="150">](https://store.steampowered.com/app/974860)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.04 s
 
 Query:
 
@@ -376,7 +372,7 @@ Query:
 
 [<img alt="Stay Silent" src="https://steamcdn-a.akamaihd.net/steam/apps/978180/library_600x900.jpg" width="150">](https://store.steampowered.com/app/978180)[<img alt="Z-Blood Mission" src="https://steamcdn-a.akamaihd.net/steam/apps/1502480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1502480)[<img alt="Zombie Defense" src="https://steamcdn-a.akamaihd.net/steam/apps/533780/library_600x900.jpg" width="150">](https://store.steampowered.com/app/533780)[<img alt="The Poisoner" src="https://steamcdn-a.akamaihd.net/steam/apps/1076290/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1076290)[<img alt="Ashley: The Emptiness Inside" src="https://steamcdn-a.akamaihd.net/steam/apps/1336970/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1336970)
 
-Elapsed time: 0.11 s
+Elapsed time: 0.08 s
 
 Query:
 
@@ -387,7 +383,7 @@ Query:
 
 [<img alt="Zombie Driver HD" src="https://steamcdn-a.akamaihd.net/steam/apps/220820/library_600x900.jpg" width="150">](https://store.steampowered.com/app/220820)[<img alt="Crash Time 2" src="https://steamcdn-a.akamaihd.net/steam/apps/11390/library_600x900.jpg" width="150">](https://store.steampowered.com/app/11390)[<img alt="Autobahn Police Simulator 2" src="https://steamcdn-a.akamaihd.net/steam/apps/483770/library_600x900.jpg" width="150">](https://store.steampowered.com/app/483770)[<img alt="Drive Buy" src="https://steamcdn-a.akamaihd.net/steam/apps/774211/library_600x900.jpg" width="150">](https://store.steampowered.com/app/774211)[<img alt="Trucks & Trailers" src="https://steamcdn-a.akamaihd.net/steam/apps/302060/library_600x900.jpg" width="150">](https://store.steampowered.com/app/302060)
 
-Elapsed time: 0.03 s
+Elapsed time: 0.09 s
 
 Query:
 
@@ -398,7 +394,7 @@ Query:
 
 [<img alt="Resident Evil 3" src="https://steamcdn-a.akamaihd.net/steam/apps/952060/library_600x900.jpg" width="150">](https://store.steampowered.com/app/952060)[<img alt="Age of Wonders: Planetfall" src="https://steamcdn-a.akamaihd.net/steam/apps/718850/library_600x900.jpg" width="150">](https://store.steampowered.com/app/718850)[<img alt="Resident Evil 3: Raccoon City Demo" src="https://steamcdn-a.akamaihd.net/steam/apps/1173690/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1173690)[<img alt="ROMANCE OF THE THREE KINGDOMS XIV" src="https://steamcdn-a.akamaihd.net/steam/apps/872410/library_600x900.jpg" width="150">](https://store.steampowered.com/app/872410)[<img alt="Age of Wonders II: The Wizard's Throne" src="https://steamcdn-a.akamaihd.net/steam/apps/61510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/61510)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -409,7 +405,7 @@ Query:
 
 [<img alt="Battle Arena VR" src="https://steamcdn-a.akamaihd.net/steam/apps/1456280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1456280)[<img alt="BADA Space Station" src="https://steamcdn-a.akamaihd.net/steam/apps/1306010/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1306010)[<img alt="The Cycle" src="https://steamcdn-a.akamaihd.net/steam/apps/868270/library_600x900.jpg" width="150">](https://store.steampowered.com/app/868270)[<img alt="Fallen Angel" src="https://steamcdn-a.akamaihd.net/steam/apps/1124560/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1124560)[<img alt="Hadean Tactics" src="https://steamcdn-a.akamaihd.net/steam/apps/1260590/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1260590)
 
-Elapsed time: 0.11 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -420,7 +416,7 @@ Query:
 
 [<img alt="Steel Armor: Blaze of War" src="https://steamcdn-a.akamaihd.net/steam/apps/286280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/286280)[<img alt="World of Tanks" src="https://steamcdn-a.akamaihd.net/steam/apps/1407200/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1407200)[<img alt="General War Memories" src="https://steamcdn-a.akamaihd.net/steam/apps/1367720/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1367720)[<img alt="Panzer Elite Action Gold Edition" src="https://steamcdn-a.akamaihd.net/steam/apps/292420/library_600x900.jpg" width="150">](https://store.steampowered.com/app/292420)[<img alt="Hero Armored Company" src="https://steamcdn-a.akamaihd.net/steam/apps/1388370/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1388370)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -431,7 +427,7 @@ Query:
 
 [<img alt="Battle Mages" src="https://steamcdn-a.akamaihd.net/steam/apps/302470/library_600x900.jpg" width="150">](https://store.steampowered.com/app/302470)[<img alt="The Saga of Nino's Transmigration (尼諾的異世界物語 ~ 光與影與各自的信仰 ~)" src="https://steamcdn-a.akamaihd.net/steam/apps/1078960/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1078960)[<img alt="巫师超凡者 Legend of the wizard" src="https://steamcdn-a.akamaihd.net/steam/apps/1106690/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1106690)[<img alt="Overlord: Fellowship of Evil" src="https://steamcdn-a.akamaihd.net/steam/apps/306670/library_600x900.jpg" width="150">](https://store.steampowered.com/app/306670)[<img alt="Blind Shot" src="https://steamcdn-a.akamaihd.net/steam/apps/1488620/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1488620)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -453,7 +449,7 @@ Query:
 
 [<img alt="Baby Goat Billy" src="https://steamcdn-a.akamaihd.net/steam/apps/1461960/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1461960)[<img alt="Legend of Keepers: Prologue" src="https://steamcdn-a.akamaihd.net/steam/apps/1151080/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1151080)[<img alt="Caves of Qud" src="https://steamcdn-a.akamaihd.net/steam/apps/333640/library_600x900.jpg" width="150">](https://store.steampowered.com/app/333640)[<img alt="Blackout: The Darkest Night" src="https://steamcdn-a.akamaihd.net/steam/apps/875400/library_600x900.jpg" width="150">](https://store.steampowered.com/app/875400)[<img alt="Mana Spark" src="https://steamcdn-a.akamaihd.net/steam/apps/630720/library_600x900.jpg" width="150">](https://store.steampowered.com/app/630720)
 
-Elapsed time: 0.08 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -464,7 +460,7 @@ Query:
 
 [<img alt="Dead Rising 4" src="https://steamcdn-a.akamaihd.net/steam/apps/543460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/543460)[<img alt="The Day After" src="https://steamcdn-a.akamaihd.net/steam/apps/1485640/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1485640)[<img alt="Session: Skateboarding Sim Game" src="https://steamcdn-a.akamaihd.net/steam/apps/861650/library_600x900.jpg" width="150">](https://store.steampowered.com/app/861650)[<img alt="Necrofugitive" src="https://steamcdn-a.akamaihd.net/steam/apps/1166890/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1166890)[<img alt="House of Fear" src="https://steamcdn-a.akamaihd.net/steam/apps/1281700/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1281700)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -475,9 +471,6 @@ Query:
 
 [<img alt="ICBM" src="https://steamcdn-a.akamaihd.net/steam/apps/1178220/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1178220)[<img alt="Beans or Bones" src="https://steamcdn-a.akamaihd.net/steam/apps/1598650/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1598650)[<img alt="The Quest for Achievements Remix" src="https://steamcdn-a.akamaihd.net/steam/apps/1125060/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1125060)[<img alt="Wolf Ridge" src="https://steamcdn-a.akamaihd.net/steam/apps/1132530/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1132530)[<img alt="Firewatch" src="https://steamcdn-a.akamaihd.net/steam/apps/383870/library_600x900.jpg" width="150">](https://store.steampowered.com/app/383870)
 
-
-Downloading banner for appID=252950 from https://steamcdn-a.akamaihd.net/steam/apps/252950/library_600x900.jpg
-Saving image content to data/resized_vertical_steam_banners/252950.jpg
 Elapsed time: 0.04 s
 
 Query:
@@ -489,7 +482,7 @@ Query:
 
 [<img alt="Inertial Drift" src="https://steamcdn-a.akamaihd.net/steam/apps/1184480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1184480)[<img alt="TrackMania² Valley" src="https://steamcdn-a.akamaihd.net/steam/apps/243360/library_600x900.jpg" width="150">](https://store.steampowered.com/app/243360)[<img alt="SRX: The Game" src="https://steamcdn-a.akamaihd.net/steam/apps/1542790/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1542790)[<img alt="CrashMetal - Cyberpunk" src="https://steamcdn-a.akamaihd.net/steam/apps/1490130/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1490130)[<img alt="Project CARS 2" src="https://steamcdn-a.akamaihd.net/steam/apps/378860/library_600x900.jpg" width="150">](https://store.steampowered.com/app/378860)
 
-Elapsed time: 0.08 s
+Elapsed time: 0.04 s
 
 Query:
 
@@ -500,7 +493,7 @@ Query:
 
 [<img alt="XIIZEAL" src="https://steamcdn-a.akamaihd.net/steam/apps/364250/library_600x900.jpg" width="150">](https://store.steampowered.com/app/364250)[<img alt="Lords of Cards" src="https://steamcdn-a.akamaihd.net/steam/apps/1628490/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1628490)[<img alt="Cities in Motion 2" src="https://steamcdn-a.akamaihd.net/steam/apps/225420/library_600x900.jpg" width="150">](https://store.steampowered.com/app/225420)[<img alt="Model City" src="https://steamcdn-a.akamaihd.net/steam/apps/1465350/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1465350)[<img alt="Earthlingo" src="https://steamcdn-a.akamaihd.net/steam/apps/1071240/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1071240)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -511,7 +504,7 @@ Query:
 
 [<img alt="Ertugrul Gazi" src="https://steamcdn-a.akamaihd.net/steam/apps/1499680/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1499680)[<img alt="Untamed Tactics" src="https://steamcdn-a.akamaihd.net/steam/apps/1538900/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1538900)[<img alt="Lords of the Realm II" src="https://steamcdn-a.akamaihd.net/steam/apps/397350/library_600x900.jpg" width="150">](https://store.steampowered.com/app/397350)[<img alt="King's Bounty II" src="https://steamcdn-a.akamaihd.net/steam/apps/1135300/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1135300)[<img alt="Praetorians" src="https://steamcdn-a.akamaihd.net/steam/apps/277460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/277460)
 
-Elapsed time: 0.08 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -526,7 +519,7 @@ Query:
 Downloading banner for appID=272060 from https://steamcdn-a.akamaihd.net/steam/apps/272060/library_600x900.jpg
 Download failed with status code 404.
 Query image not found for appID=272060.
-Elapsed time: 0.03 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -537,7 +530,7 @@ Query:
 
 [<img alt="Collapse" src="https://steamcdn-a.akamaihd.net/steam/apps/289620/library_600x900.jpg" width="150">](https://store.steampowered.com/app/289620)[<img alt="Espire 1: VR Operative" src="https://steamcdn-a.akamaihd.net/steam/apps/669290/library_600x900.jpg" width="150">](https://store.steampowered.com/app/669290)[<img alt="Aggression: Europe Under Fire" src="https://steamcdn-a.akamaihd.net/steam/apps/289580/library_600x900.jpg" width="150">](https://store.steampowered.com/app/289580)[<img alt="Deadly Station" src="https://steamcdn-a.akamaihd.net/steam/apps/850310/library_600x900.jpg" width="150">](https://store.steampowered.com/app/850310)[<img alt="Mediterranean Assault: 1943" src="https://steamcdn-a.akamaihd.net/steam/apps/1488170/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1488170)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -548,7 +541,7 @@ Query:
 
 [<img alt="Pixel Puzzles 2: RADical ROACH" src="https://steamcdn-a.akamaihd.net/steam/apps/504880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/504880)[<img alt="River City Super Sports Challenge ~All Stars Special~" src="https://steamcdn-a.akamaihd.net/steam/apps/326340/library_600x900.jpg" width="150">](https://store.steampowered.com/app/326340)[<img alt="Monster Prom 2: Monster Camp" src="https://steamcdn-a.akamaihd.net/steam/apps/1140270/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1140270)[<img alt="Yu-Gi-Oh! Legacy of the Duelist : Link Evolution" src="https://steamcdn-a.akamaihd.net/steam/apps/1150640/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1150640)[<img alt="8-bit Adventure Anthology: Volume I" src="https://steamcdn-a.akamaihd.net/steam/apps/664850/library_600x900.jpg" width="150">](https://store.steampowered.com/app/664850)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.08 s
 
 Query:
 
@@ -559,7 +552,7 @@ Query:
 
 [<img alt="Alien 911" src="https://steamcdn-a.akamaihd.net/steam/apps/984220/library_600x900.jpg" width="150">](https://store.steampowered.com/app/984220)[<img alt="Torchlight III" src="https://steamcdn-a.akamaihd.net/steam/apps/1030210/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1030210)[<img alt="Tank games Zoo War: Battle Royale online" src="https://steamcdn-a.akamaihd.net/steam/apps/612240/library_600x900.jpg" width="150">](https://store.steampowered.com/app/612240)[<img alt="Gladiators: The Unconquered" src="https://steamcdn-a.akamaihd.net/steam/apps/929390/library_600x900.jpg" width="150">](https://store.steampowered.com/app/929390)[<img alt="Dead Alliance™" src="https://steamcdn-a.akamaihd.net/steam/apps/626200/library_600x900.jpg" width="150">](https://store.steampowered.com/app/626200)
 
-Elapsed time: 0.07 s
+Elapsed time: 0.04 s
 
 Query:
 
@@ -570,7 +563,7 @@ Query:
 
 [<img alt="Kaiju Fishing" src="https://steamcdn-a.akamaihd.net/steam/apps/1043110/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1043110)[<img alt="Damsel" src="https://steamcdn-a.akamaihd.net/steam/apps/452410/library_600x900.jpg" width="150">](https://store.steampowered.com/app/452410)[<img alt="Amendium" src="https://steamcdn-a.akamaihd.net/steam/apps/1269650/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1269650)[<img alt="PAWARUMI" src="https://steamcdn-a.akamaihd.net/steam/apps/610410/library_600x900.jpg" width="150">](https://store.steampowered.com/app/610410)[<img alt="Carly and the Reaperman - Escape from the Underworld" src="https://steamcdn-a.akamaihd.net/steam/apps/547480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/547480)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -581,7 +574,7 @@ Query:
 
 [<img alt="Carma" src="https://steamcdn-a.akamaihd.net/steam/apps/1603990/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1603990)[<img alt="Before We Leave" src="https://steamcdn-a.akamaihd.net/steam/apps/1073910/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1073910)[<img alt="Cultures - Northland" src="https://steamcdn-a.akamaihd.net/steam/apps/351860/library_600x900.jpg" width="150">](https://store.steampowered.com/app/351860)[<img alt="Gamitate - Meditate, Relax, Feel Better" src="https://steamcdn-a.akamaihd.net/steam/apps/1370970/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1370970)[<img alt="This Is Not The End" src="https://steamcdn-a.akamaihd.net/steam/apps/1213140/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1213140)
 
-Elapsed time: 0.09 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -592,7 +585,7 @@ Query:
 
 [<img alt="UNBREAKER" src="https://steamcdn-a.akamaihd.net/steam/apps/977560/library_600x900.jpg" width="150">](https://store.steampowered.com/app/977560)[<img alt="Turtoa: Global Rhythm" src="https://steamcdn-a.akamaihd.net/steam/apps/1239930/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1239930)[<img alt="Grapple Force Rena" src="https://steamcdn-a.akamaihd.net/steam/apps/794550/library_600x900.jpg" width="150">](https://store.steampowered.com/app/794550)[<img alt="Dynasty Feud" src="https://steamcdn-a.akamaihd.net/steam/apps/493180/library_600x900.jpg" width="150">](https://store.steampowered.com/app/493180)[<img alt="Shady Lewd Kart" src="https://steamcdn-a.akamaihd.net/steam/apps/1200730/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1200730)
 
-Elapsed time: 0.07 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -614,7 +607,7 @@ Query:
 
 [<img alt="Zero-K" src="https://steamcdn-a.akamaihd.net/steam/apps/334920/library_600x900.jpg" width="150">](https://store.steampowered.com/app/334920)[<img alt="The Cycle" src="https://steamcdn-a.akamaihd.net/steam/apps/868270/library_600x900.jpg" width="150">](https://store.steampowered.com/app/868270)[<img alt="ARIA CHRONICLE" src="https://steamcdn-a.akamaihd.net/steam/apps/1229900/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1229900)[<img alt="Fate Arena (Alpha)" src="https://steamcdn-a.akamaihd.net/steam/apps/1248650/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1248650)[<img alt="Meridian: Squad 22" src="https://steamcdn-a.akamaihd.net/steam/apps/451400/library_600x900.jpg" width="150">](https://store.steampowered.com/app/451400)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -625,7 +618,7 @@ Query:
 
 [<img alt="Bigger Guns" src="https://steamcdn-a.akamaihd.net/steam/apps/937860/library_600x900.jpg" width="150">](https://store.steampowered.com/app/937860)[<img alt="Mage Mania" src="https://steamcdn-a.akamaihd.net/steam/apps/1101170/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1101170)[<img alt="BomberX" src="https://steamcdn-a.akamaihd.net/steam/apps/1208900/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1208900)[<img alt="Super Match! The Ultimate Matching Game" src="https://steamcdn-a.akamaihd.net/steam/apps/1438280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1438280)[<img alt="LIGHT⚡️NITE" src="https://steamcdn-a.akamaihd.net/steam/apps/1271810/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1271810)
 
-Elapsed time: 0.07 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -636,7 +629,7 @@ Query:
 
 [<img alt="Diggerman" src="https://steamcdn-a.akamaihd.net/steam/apps/1001600/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1001600)[<img alt="ZIC: Survival" src="https://steamcdn-a.akamaihd.net/steam/apps/1065210/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1065210)[<img alt="THE VIDEOKID" src="https://steamcdn-a.akamaihd.net/steam/apps/577700/library_600x900.jpg" width="150">](https://store.steampowered.com/app/577700)[<img alt="Timewalk Tower Defense" src="https://steamcdn-a.akamaihd.net/steam/apps/1365590/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1365590)[<img alt="Flat Kingdom Paper's Cut Edition" src="https://steamcdn-a.akamaihd.net/steam/apps/405970/library_600x900.jpg" width="150">](https://store.steampowered.com/app/405970)
 
-Elapsed time: 0.03 s
+Elapsed time: 0.12 s
 
 Query:
 
@@ -647,7 +640,7 @@ Query:
 
 [<img alt="Don't Starve" src="https://steamcdn-a.akamaihd.net/steam/apps/219740/library_600x900.jpg" width="150">](https://store.steampowered.com/app/219740)[<img alt="Foodie Bear" src="https://steamcdn-a.akamaihd.net/steam/apps/1103520/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1103520)[<img alt="Abyss of Death" src="https://steamcdn-a.akamaihd.net/steam/apps/1354000/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1354000)[<img alt="Crush Your Enemies" src="https://steamcdn-a.akamaihd.net/steam/apps/406850/library_600x900.jpg" width="150">](https://store.steampowered.com/app/406850)[<img alt="Minesweep World" src="https://steamcdn-a.akamaihd.net/steam/apps/1129200/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1129200)
 
-Elapsed time: 0.09 s
+Elapsed time: 0.07 s
 
 Query:
 
@@ -658,7 +651,7 @@ Query:
 
 [<img alt="Red Orchestra 2: Heroes of Stalingrad with Rising Storm" src="https://steamcdn-a.akamaihd.net/steam/apps/35450/library_600x900.jpg" width="150">](https://store.steampowered.com/app/35450)[<img alt="XCOM®: Chimera Squad" src="https://steamcdn-a.akamaihd.net/steam/apps/882100/library_600x900.jpg" width="150">](https://store.steampowered.com/app/882100)[<img alt="Stellar Tactics" src="https://steamcdn-a.akamaihd.net/steam/apps/465490/library_600x900.jpg" width="150">](https://store.steampowered.com/app/465490)[<img alt="War Rock" src="https://steamcdn-a.akamaihd.net/steam/apps/880850/library_600x900.jpg" width="150">](https://store.steampowered.com/app/880850)[<img alt="Insurgency: Sandstorm" src="https://steamcdn-a.akamaihd.net/steam/apps/581320/library_600x900.jpg" width="150">](https://store.steampowered.com/app/581320)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -680,7 +673,7 @@ Query:
 
 [<img alt="Thronebreaker: The Witcher Tales" src="https://steamcdn-a.akamaihd.net/steam/apps/973760/library_600x900.jpg" width="150">](https://store.steampowered.com/app/973760)[<img alt="Thief Simulator 2" src="https://steamcdn-a.akamaihd.net/steam/apps/1332720/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1332720)[<img alt="Sairento VR" src="https://steamcdn-a.akamaihd.net/steam/apps/555880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/555880)[<img alt="Helheim" src="https://steamcdn-a.akamaihd.net/steam/apps/924100/library_600x900.jpg" width="150">](https://store.steampowered.com/app/924100)[<img alt="Galactic Force" src="https://steamcdn-a.akamaihd.net/steam/apps/762080/library_600x900.jpg" width="150">](https://store.steampowered.com/app/762080)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -691,7 +684,7 @@ Query:
 
 [<img alt="Wunderling" src="https://steamcdn-a.akamaihd.net/steam/apps/732930/library_600x900.jpg" width="150">](https://store.steampowered.com/app/732930)[<img alt="My Free Farm 2" src="https://steamcdn-a.akamaihd.net/steam/apps/799240/library_600x900.jpg" width="150">](https://store.steampowered.com/app/799240)[<img alt="Mython Island" src="https://steamcdn-a.akamaihd.net/steam/apps/1419070/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1419070)[<img alt="Jelly Brawl" src="https://steamcdn-a.akamaihd.net/steam/apps/1278350/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1278350)[<img alt="Jelly Brawl: Classic" src="https://steamcdn-a.akamaihd.net/steam/apps/1386040/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1386040)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.05 s
 
 Query:
 
@@ -702,7 +695,7 @@ Query:
 
 [<img alt="Close Combat: The Bloody First" src="https://steamcdn-a.akamaihd.net/steam/apps/811880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/811880)[<img alt="Frostpoint VR: Proving Grounds" src="https://steamcdn-a.akamaihd.net/steam/apps/1176640/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1176640)[<img alt="ShadowSide" src="https://steamcdn-a.akamaihd.net/steam/apps/643820/library_600x900.jpg" width="150">](https://store.steampowered.com/app/643820)[<img alt="Stay Alive: Apocalypse" src="https://steamcdn-a.akamaihd.net/steam/apps/622420/library_600x900.jpg" width="150">](https://store.steampowered.com/app/622420)[<img alt="Savage Lands" src="https://steamcdn-a.akamaihd.net/steam/apps/307880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/307880)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.04 s
 
 Query:
 
@@ -713,7 +706,7 @@ Query:
 
 [<img alt="War Girl" src="https://steamcdn-a.akamaihd.net/steam/apps/616580/library_600x900.jpg" width="150">](https://store.steampowered.com/app/616580)[<img alt="Clam Man" src="https://steamcdn-a.akamaihd.net/steam/apps/1000640/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1000640)[<img alt="Kovox Pitch" src="https://steamcdn-a.akamaihd.net/steam/apps/1299810/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1299810)[<img alt="A Lot of Universes" src="https://steamcdn-a.akamaihd.net/steam/apps/1303370/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1303370)[<img alt="Food Comes From Above" src="https://steamcdn-a.akamaihd.net/steam/apps/1538770/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1538770)
 
-Elapsed time: 0.08 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -724,7 +717,7 @@ Query:
 
 [<img alt="Redemption of the Damned" src="https://steamcdn-a.akamaihd.net/steam/apps/1620420/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1620420)[<img alt="Ken Follett's The Pillars of the Earth" src="https://steamcdn-a.akamaihd.net/steam/apps/234270/library_600x900.jpg" width="150">](https://store.steampowered.com/app/234270)[<img alt="Might is Right" src="https://steamcdn-a.akamaihd.net/steam/apps/1152160/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1152160)[<img alt="Zombies on a Plane" src="https://steamcdn-a.akamaihd.net/steam/apps/297450/library_600x900.jpg" width="150">](https://store.steampowered.com/app/297450)[<img alt="Tyrania - A Kinetic Visual Novel" src="https://steamcdn-a.akamaihd.net/steam/apps/1217490/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1217490)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.08 s
 
 Query:
 
@@ -735,7 +728,7 @@ Query:
 
 [<img alt="Evolva" src="https://steamcdn-a.akamaihd.net/steam/apps/771430/library_600x900.jpg" width="150">](https://store.steampowered.com/app/771430)[<img alt="传奇世界之仗剑天涯H5" src="https://steamcdn-a.akamaihd.net/steam/apps/1486750/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1486750)[<img alt="Heroes of Fantasia" src="https://steamcdn-a.akamaihd.net/steam/apps/1329310/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1329310)[<img alt="Champions Online" src="https://steamcdn-a.akamaihd.net/steam/apps/9880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/9880)[<img alt="Aeon Must Die!" src="https://steamcdn-a.akamaihd.net/steam/apps/1089930/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1089930)
 
-Elapsed time: 0.03 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -750,10 +743,7 @@ Query:
 Downloading banner for appID=417910 from https://steamcdn-a.akamaihd.net/steam/apps/417910/library_600x900.jpg
 Download failed with status code 404.
 Query image not found for appID=417910.
-
-Downloading banner for appID=431960 from https://steamcdn-a.akamaihd.net/steam/apps/431960/library_600x900.jpg
-Saving image content to data/resized_vertical_steam_banners/431960.jpg
-Elapsed time: 0.07 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -764,7 +754,7 @@ Query:
 
 [<img alt="Cyberline Racing" src="https://steamcdn-a.akamaihd.net/steam/apps/514460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/514460)[<img alt="Real Drift" src="https://steamcdn-a.akamaihd.net/steam/apps/817680/library_600x900.jpg" width="150">](https://store.steampowered.com/app/817680)[<img alt="SRX: The Game" src="https://steamcdn-a.akamaihd.net/steam/apps/1542790/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1542790)[<img alt="Torque Drift" src="https://steamcdn-a.akamaihd.net/steam/apps/1029550/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1029550)[<img alt="Splash Cars" src="https://steamcdn-a.akamaihd.net/steam/apps/1464290/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1464290)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -779,7 +769,7 @@ Query:
 Downloading banner for appID=439700 from https://steamcdn-a.akamaihd.net/steam/apps/439700/library_600x900.jpg
 Download failed with status code 404.
 Query image not found for appID=439700.
-Elapsed time: 0.09 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -823,7 +813,7 @@ Query:
 
 [<img alt="Blow Up Pieces: Unleashed" src="https://steamcdn-a.akamaihd.net/steam/apps/895510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/895510)[<img alt="Elly's Cake Cafe" src="https://steamcdn-a.akamaihd.net/steam/apps/1329450/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1329450)[<img alt="FEZ" src="https://steamcdn-a.akamaihd.net/steam/apps/224760/library_600x900.jpg" width="150">](https://store.steampowered.com/app/224760)[<img alt="Super Lucky's Tale" src="https://steamcdn-a.akamaihd.net/steam/apps/847360/library_600x900.jpg" width="150">](https://store.steampowered.com/app/847360)[<img alt="Spheroids" src="https://steamcdn-a.akamaihd.net/steam/apps/586430/library_600x900.jpg" width="150">](https://store.steampowered.com/app/586430)
 
-Elapsed time: 0.11 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -834,7 +824,7 @@ Query:
 
 [<img alt="The Woods: VR Escape the Room" src="https://steamcdn-a.akamaihd.net/steam/apps/1025740/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1025740)[<img alt="The Chase" src="https://steamcdn-a.akamaihd.net/steam/apps/1461480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1461480)[<img alt="PROJECT D : Human Risen" src="https://steamcdn-a.akamaihd.net/steam/apps/1179280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1179280)[<img alt="gogogo" src="https://steamcdn-a.akamaihd.net/steam/apps/1439090/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1439090)[<img alt="四圣传说之黑暗森林" src="https://steamcdn-a.akamaihd.net/steam/apps/1063910/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1063910)
 
-Elapsed time: 0.07 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -845,7 +835,7 @@ Query:
 
 [<img alt="Project Hive" src="https://steamcdn-a.akamaihd.net/steam/apps/1454100/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1454100)[<img alt="Dark Light" src="https://steamcdn-a.akamaihd.net/steam/apps/1134520/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1134520)[<img alt="S.T.A.L.K.E.R.: Call of Pripyat" src="https://steamcdn-a.akamaihd.net/steam/apps/41700/library_600x900.jpg" width="150">](https://store.steampowered.com/app/41700)[<img alt="Fallout: A Post Nuclear Role Playing Game" src="https://steamcdn-a.akamaihd.net/steam/apps/38400/library_600x900.jpg" width="150">](https://store.steampowered.com/app/38400)[<img alt="SCP: Secret Laboratory" src="https://steamcdn-a.akamaihd.net/steam/apps/700330/library_600x900.jpg" width="150">](https://store.steampowered.com/app/700330)
 
-Elapsed time: 0.09 s
+Elapsed time: 0.05 s
 
 Query:
 
@@ -856,7 +846,7 @@ Query:
 
 [<img alt="Perfect" src="https://steamcdn-a.akamaihd.net/steam/apps/540740/library_600x900.jpg" width="150">](https://store.steampowered.com/app/540740)[<img alt="Battlestations: Midway" src="https://steamcdn-a.akamaihd.net/steam/apps/6870/library_600x900.jpg" width="150">](https://store.steampowered.com/app/6870)[<img alt="Gone Fireflies" src="https://steamcdn-a.akamaihd.net/steam/apps/784100/library_600x900.jpg" width="150">](https://store.steampowered.com/app/784100)[<img alt="Debris" src="https://steamcdn-a.akamaihd.net/steam/apps/669660/library_600x900.jpg" width="150">](https://store.steampowered.com/app/669660)[<img alt="Gravitators" src="https://steamcdn-a.akamaihd.net/steam/apps/1321890/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1321890)
 
-Elapsed time: 0.07 s
+Elapsed time: 0.12 s
 
 Query:
 
@@ -867,7 +857,7 @@ Query:
 
 [<img alt="MEMORIES OF MARS" src="https://steamcdn-a.akamaihd.net/steam/apps/644290/library_600x900.jpg" width="150">](https://store.steampowered.com/app/644290)[<img alt="Dead Rising 4" src="https://steamcdn-a.akamaihd.net/steam/apps/543460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/543460)[<img alt="The Walking Dead" src="https://steamcdn-a.akamaihd.net/steam/apps/207610/library_600x900.jpg" width="150">](https://store.steampowered.com/app/207610)[<img alt="Wasteland 2: Director's Cut" src="https://steamcdn-a.akamaihd.net/steam/apps/240760/library_600x900.jpg" width="150">](https://store.steampowered.com/app/240760)[<img alt="The Way Of Love: Sub Zero" src="https://steamcdn-a.akamaihd.net/steam/apps/461590/library_600x900.jpg" width="150">](https://store.steampowered.com/app/461590)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.08 s
 
 Query:
 
@@ -889,7 +879,7 @@ Query:
 
 [<img alt="AeternoBlade II: Director's Rewind" src="https://steamcdn-a.akamaihd.net/steam/apps/1249070/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1249070)[<img alt="Dark Fantasy: Jigsaw Puzzle" src="https://steamcdn-a.akamaihd.net/steam/apps/955320/library_600x900.jpg" width="150">](https://store.steampowered.com/app/955320)[<img alt="Alexa's Wild Night" src="https://steamcdn-a.akamaihd.net/steam/apps/457370/library_600x900.jpg" width="150">](https://store.steampowered.com/app/457370)[<img alt="Living Legends Remastered: Ice Rose Collector's Edition" src="https://steamcdn-a.akamaihd.net/steam/apps/1313350/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1313350)[<img alt="无上道" src="https://steamcdn-a.akamaihd.net/steam/apps/1248220/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1248220)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -911,7 +901,7 @@ Query:
 
 [<img alt="Kra-Ken" src="https://steamcdn-a.akamaihd.net/steam/apps/1105560/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1105560)[<img alt="Blade Assault" src="https://steamcdn-a.akamaihd.net/steam/apps/1367300/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1367300)[<img alt="Colossus Down" src="https://steamcdn-a.akamaihd.net/steam/apps/1394810/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1394810)[<img alt="Arietta of Spirits" src="https://steamcdn-a.akamaihd.net/steam/apps/1140170/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1140170)[<img alt="Black Future '88" src="https://steamcdn-a.akamaihd.net/steam/apps/751820/library_600x900.jpg" width="150">](https://store.steampowered.com/app/751820)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -922,7 +912,7 @@ Query:
 
 [<img alt="Infinite Mini Golf" src="https://steamcdn-a.akamaihd.net/steam/apps/446550/library_600x900.jpg" width="150">](https://store.steampowered.com/app/446550)[<img alt="Rising Star 2" src="https://steamcdn-a.akamaihd.net/steam/apps/1235110/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1235110)[<img alt="Gladiators: The Unconquered" src="https://steamcdn-a.akamaihd.net/steam/apps/929390/library_600x900.jpg" width="150">](https://store.steampowered.com/app/929390)[<img alt="AR-K: The Great Escape" src="https://steamcdn-a.akamaihd.net/steam/apps/368890/library_600x900.jpg" width="150">](https://store.steampowered.com/app/368890)[<img alt="Shores Unknown" src="https://steamcdn-a.akamaihd.net/steam/apps/899460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/899460)
 
-Elapsed time: 0.09 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -944,7 +934,7 @@ Query:
 
 [<img alt="Hanefield Asylum" src="https://steamcdn-a.akamaihd.net/steam/apps/1364000/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1364000)[<img alt="Sheptun" src="https://steamcdn-a.akamaihd.net/steam/apps/1234900/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1234900)[<img alt="The Spoon Of Doom" src="https://steamcdn-a.akamaihd.net/steam/apps/1285800/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1285800)[<img alt="ZeroZone2020" src="https://steamcdn-a.akamaihd.net/steam/apps/1128100/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1128100)[<img alt="Scene Investigators" src="https://steamcdn-a.akamaihd.net/steam/apps/1159830/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1159830)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.08 s
 
 Query:
 
@@ -966,7 +956,7 @@ Query:
 
 [<img alt="The Walking Dead" src="https://steamcdn-a.akamaihd.net/steam/apps/207610/library_600x900.jpg" width="150">](https://store.steampowered.com/app/207610)[<img alt="Victoria II" src="https://steamcdn-a.akamaihd.net/steam/apps/42960/library_600x900.jpg" width="150">](https://store.steampowered.com/app/42960)[<img alt="LARA CROFT AND THE TEMPLE OF OSIRIS™" src="https://steamcdn-a.akamaihd.net/steam/apps/289690/library_600x900.jpg" width="150">](https://store.steampowered.com/app/289690)[<img alt="Project Warlock" src="https://steamcdn-a.akamaihd.net/steam/apps/893680/library_600x900.jpg" width="150">](https://store.steampowered.com/app/893680)[<img alt="Dark Void™" src="https://steamcdn-a.akamaihd.net/steam/apps/45710/library_600x900.jpg" width="150">](https://store.steampowered.com/app/45710)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -977,7 +967,7 @@ Query:
 
 [<img alt="My Dear Prince" src="https://steamcdn-a.akamaihd.net/steam/apps/1288560/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1288560)[<img alt="Sakura Agent" src="https://steamcdn-a.akamaihd.net/steam/apps/575510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/575510)[<img alt="Yokai's Secret" src="https://steamcdn-a.akamaihd.net/steam/apps/1146630/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1146630)[<img alt="Sword Reverie" src="https://steamcdn-a.akamaihd.net/steam/apps/1377430/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1377430)[<img alt="Azur Lane Crosswave" src="https://steamcdn-a.akamaihd.net/steam/apps/1150080/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1150080)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.08 s
 
 Query:
 
@@ -988,7 +978,7 @@ Query:
 
 [<img alt="Syntherapy" src="https://steamcdn-a.akamaihd.net/steam/apps/1077470/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1077470)[<img alt="City Block Builder" src="https://steamcdn-a.akamaihd.net/steam/apps/1191800/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1191800)[<img alt="Roundabout" src="https://steamcdn-a.akamaihd.net/steam/apps/303430/library_600x900.jpg" width="150">](https://store.steampowered.com/app/303430)[<img alt="Prominence Poker" src="https://steamcdn-a.akamaihd.net/steam/apps/384180/library_600x900.jpg" width="150">](https://store.steampowered.com/app/384180)[<img alt="Putin Life" src="https://steamcdn-a.akamaihd.net/steam/apps/1151390/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1151390)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -999,7 +989,7 @@ Query:
 
 [<img alt="Tribal Pass" src="https://steamcdn-a.akamaihd.net/steam/apps/470270/library_600x900.jpg" width="150">](https://store.steampowered.com/app/470270)[<img alt="The Last Sky" src="https://steamcdn-a.akamaihd.net/steam/apps/536900/library_600x900.jpg" width="150">](https://store.steampowered.com/app/536900)[<img alt="Treasure Fleet" src="https://steamcdn-a.akamaihd.net/steam/apps/1120280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1120280)[<img alt="Z Arena" src="https://steamcdn-a.akamaihd.net/steam/apps/1411460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1411460)[<img alt="SpellForce 3: Versus Edition" src="https://steamcdn-a.akamaihd.net/steam/apps/1416260/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1416260)
 
-Elapsed time: 0.07 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -1010,7 +1000,7 @@ Query:
 
 [<img alt="Starstruck: Prologue" src="https://steamcdn-a.akamaihd.net/steam/apps/1297720/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1297720)[<img alt="MewnBase" src="https://steamcdn-a.akamaihd.net/steam/apps/743130/library_600x900.jpg" width="150">](https://store.steampowered.com/app/743130)[<img alt="The Revenge of Johnny Bonasera: Episode 4" src="https://steamcdn-a.akamaihd.net/steam/apps/1221860/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1221860)[<img alt="BigChick" src="https://steamcdn-a.akamaihd.net/steam/apps/1406000/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1406000)[<img alt="Submarine Adventure" src="https://steamcdn-a.akamaihd.net/steam/apps/1262730/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1262730)
 
-Elapsed time: 0.03 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -1032,7 +1022,7 @@ Query:
 
 [<img alt="Yono and the Celestial Elephants" src="https://steamcdn-a.akamaihd.net/steam/apps/602430/library_600x900.jpg" width="150">](https://store.steampowered.com/app/602430)[<img alt="80 Days" src="https://steamcdn-a.akamaihd.net/steam/apps/381780/library_600x900.jpg" width="150">](https://store.steampowered.com/app/381780)[<img alt="GTTOD: Get To The Orange Door" src="https://steamcdn-a.akamaihd.net/steam/apps/541200/library_600x900.jpg" width="150">](https://store.steampowered.com/app/541200)[<img alt="Avis: Lost Souls" src="https://steamcdn-a.akamaihd.net/steam/apps/1145480/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1145480)[<img alt="Space Colonizers" src="https://steamcdn-a.akamaihd.net/steam/apps/850940/library_600x900.jpg" width="150">](https://store.steampowered.com/app/850940)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.04 s
 
 Query:
 
@@ -1065,7 +1055,7 @@ Query:
 
 [<img alt="Wobbly Life" src="https://steamcdn-a.akamaihd.net/steam/apps/1211020/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1211020)[<img alt="Steven Universe: Unleash the Light" src="https://steamcdn-a.akamaihd.net/steam/apps/1379560/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1379560)[<img alt="Skelittle: A Giant Party!!" src="https://steamcdn-a.akamaihd.net/steam/apps/916960/library_600x900.jpg" width="150">](https://store.steampowered.com/app/916960)[<img alt="Spheroids" src="https://steamcdn-a.akamaihd.net/steam/apps/586430/library_600x900.jpg" width="150">](https://store.steampowered.com/app/586430)[<img alt="Titeuf: Mega Party" src="https://steamcdn-a.akamaihd.net/steam/apps/1165610/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1165610)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.04 s
 
 Query:
 
@@ -1076,7 +1066,7 @@ Query:
 
 [<img alt="Dead Island Retro Revenge" src="https://steamcdn-a.akamaihd.net/steam/apps/337360/library_600x900.jpg" width="150">](https://store.steampowered.com/app/337360)[<img alt="Night Jackal" src="https://steamcdn-a.akamaihd.net/steam/apps/1271530/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1271530)[<img alt="Fantasy Heroes 2" src="https://steamcdn-a.akamaihd.net/steam/apps/1420970/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1420970)[<img alt="Dungeon Of Dark" src="https://steamcdn-a.akamaihd.net/steam/apps/1268540/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1268540)[<img alt="Deck of Ashes" src="https://steamcdn-a.akamaihd.net/steam/apps/1016730/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1016730)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.10 s
 
 Query:
 
@@ -1091,6 +1081,17 @@ Elapsed time: 0.10 s
 
 Query:
 
+[<img alt="Slay the Spire" src="https://steamcdn-a.akamaihd.net/steam/apps/646570/library_600x900.jpg" width="150">](https://store.steampowered.com/app/646570)
+
+
+[<img alt="Slay the Spire" src="https://steamcdn-a.akamaihd.net/steam/apps/646570/library_600x900.jpg" width="150">](https://store.steampowered.com/app/646570)[<img alt="Seven: Enhanced Edition" src="https://steamcdn-a.akamaihd.net/steam/apps/471010/library_600x900.jpg" width="150">](https://store.steampowered.com/app/471010)[<img alt="Unavowed" src="https://steamcdn-a.akamaihd.net/steam/apps/336140/library_600x900.jpg" width="150">](https://store.steampowered.com/app/336140)[<img alt="KryptCrawler" src="https://steamcdn-a.akamaihd.net/steam/apps/691590/library_600x900.jpg" width="150">](https://store.steampowered.com/app/691590)[<img alt="Bestiary of Sigillum" src="https://steamcdn-a.akamaihd.net/steam/apps/922530/library_600x900.jpg" width="150">](https://store.steampowered.com/app/922530)
+
+[<img alt="Rebuild 3: Gangs of Deadsville" src="https://steamcdn-a.akamaihd.net/steam/apps/257170/library_600x900.jpg" width="150">](https://store.steampowered.com/app/257170)[<img alt="Torches of Fate" src="https://steamcdn-a.akamaihd.net/steam/apps/1259220/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1259220)[<img alt="Volcano Tower" src="https://steamcdn-a.akamaihd.net/steam/apps/778650/library_600x900.jpg" width="150">](https://store.steampowered.com/app/778650)[<img alt="Defiance 2050" src="https://steamcdn-a.akamaihd.net/steam/apps/743090/library_600x900.jpg" width="150">](https://store.steampowered.com/app/743090)[<img alt="HELLFRONT: HONEYMOON" src="https://steamcdn-a.akamaihd.net/steam/apps/824460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/824460)
+
+Elapsed time: 0.03 s
+
+Query:
+
 [<img alt="Celeste" src="https://steamcdn-a.akamaihd.net/steam/apps/504230/library_600x900.jpg" width="150">](https://store.steampowered.com/app/504230)
 
 
@@ -1098,7 +1099,7 @@ Query:
 
 [<img alt="ProtoCorgi" src="https://steamcdn-a.akamaihd.net/steam/apps/1039280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1039280)[<img alt="Lost Castle / 失落城堡" src="https://steamcdn-a.akamaihd.net/steam/apps/434650/library_600x900.jpg" width="150">](https://store.steampowered.com/app/434650)[<img alt="Swords and Soldiers 2 Shawarmageddon" src="https://steamcdn-a.akamaihd.net/steam/apps/703880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/703880)[<img alt="Fossil Hunters" src="https://steamcdn-a.akamaihd.net/steam/apps/690150/library_600x900.jpg" width="150">](https://store.steampowered.com/app/690150)[<img alt="Realms of Magic" src="https://steamcdn-a.akamaihd.net/steam/apps/490280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/490280)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.03 s
 
 Query:
 
@@ -1109,18 +1110,18 @@ Query:
 
 [<img alt="Iron Blade: Medieval RPG" src="https://steamcdn-a.akamaihd.net/steam/apps/1087730/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1087730)[<img alt="Credence Filter" src="https://steamcdn-a.akamaihd.net/steam/apps/557320/library_600x900.jpg" width="150">](https://store.steampowered.com/app/557320)[<img alt="Last Epoch" src="https://steamcdn-a.akamaihd.net/steam/apps/899770/library_600x900.jpg" width="150">](https://store.steampowered.com/app/899770)[<img alt="Orcs Must Die! 2" src="https://steamcdn-a.akamaihd.net/steam/apps/201790/library_600x900.jpg" width="150">](https://store.steampowered.com/app/201790)[<img alt="MU Legend" src="https://steamcdn-a.akamaihd.net/steam/apps/874240/library_600x900.jpg" width="150">](https://store.steampowered.com/app/874240)
 
-Elapsed time: 0.04 s
+Elapsed time: 0.03 s
 
 Query:
 
-[<img alt="Slay the Spire" src="https://steamcdn-a.akamaihd.net/steam/apps/646570/library_600x900.jpg" width="150">](https://store.steampowered.com/app/646570)
+[<img alt="Artifact" src="https://steamcdn-a.akamaihd.net/steam/apps/583950/library_600x900.jpg" width="150">](https://store.steampowered.com/app/583950)
 
 
-[<img alt="Slay the Spire" src="https://steamcdn-a.akamaihd.net/steam/apps/646570/library_600x900.jpg" width="150">](https://store.steampowered.com/app/646570)[<img alt="Seven: Enhanced Edition" src="https://steamcdn-a.akamaihd.net/steam/apps/471010/library_600x900.jpg" width="150">](https://store.steampowered.com/app/471010)[<img alt="Unavowed" src="https://steamcdn-a.akamaihd.net/steam/apps/336140/library_600x900.jpg" width="150">](https://store.steampowered.com/app/336140)[<img alt="KryptCrawler" src="https://steamcdn-a.akamaihd.net/steam/apps/691590/library_600x900.jpg" width="150">](https://store.steampowered.com/app/691590)[<img alt="Bestiary of Sigillum" src="https://steamcdn-a.akamaihd.net/steam/apps/922530/library_600x900.jpg" width="150">](https://store.steampowered.com/app/922530)
+[<img alt="Artifact" src="https://steamcdn-a.akamaihd.net/steam/apps/583950/library_600x900.jpg" width="150">](https://store.steampowered.com/app/583950)[<img alt="Monster Collector" src="https://steamcdn-a.akamaihd.net/steam/apps/1423090/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1423090)[<img alt="My Jigsaw Adventures - A Lost Story" src="https://steamcdn-a.akamaihd.net/steam/apps/1297230/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1297230)[<img alt="Craft In Abyss" src="https://steamcdn-a.akamaihd.net/steam/apps/1255050/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1255050)[<img alt="Gloomy Eyes" src="https://steamcdn-a.akamaihd.net/steam/apps/1111620/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1111620)
 
-[<img alt="Rebuild 3: Gangs of Deadsville" src="https://steamcdn-a.akamaihd.net/steam/apps/257170/library_600x900.jpg" width="150">](https://store.steampowered.com/app/257170)[<img alt="Torches of Fate" src="https://steamcdn-a.akamaihd.net/steam/apps/1259220/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1259220)[<img alt="Volcano Tower" src="https://steamcdn-a.akamaihd.net/steam/apps/778650/library_600x900.jpg" width="150">](https://store.steampowered.com/app/778650)[<img alt="Defiance 2050" src="https://steamcdn-a.akamaihd.net/steam/apps/743090/library_600x900.jpg" width="150">](https://store.steampowered.com/app/743090)[<img alt="HELLFRONT: HONEYMOON" src="https://steamcdn-a.akamaihd.net/steam/apps/824460/library_600x900.jpg" width="150">](https://store.steampowered.com/app/824460)
+[<img alt="Troll Hunter VR" src="https://steamcdn-a.akamaihd.net/steam/apps/1234880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1234880)[<img alt="Castle Explorer" src="https://steamcdn-a.akamaihd.net/steam/apps/531780/library_600x900.jpg" width="150">](https://store.steampowered.com/app/531780)[<img alt="Battlefield V" src="https://steamcdn-a.akamaihd.net/steam/apps/1238810/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1238810)[<img alt="My Jigsaw Adventures - Forgotten Destiny" src="https://steamcdn-a.akamaihd.net/steam/apps/1452130/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1452130)[<img alt="心境 VR / Mind VR Exploration" src="https://steamcdn-a.akamaihd.net/steam/apps/1383450/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1383450)
 
-Elapsed time: 0.10 s
+Elapsed time: 0.11 s
 
 Query:
 
@@ -1131,13 +1132,3 @@ Query:
 
 [<img alt="Jonas Willy Online" src="https://steamcdn-a.akamaihd.net/steam/apps/1350280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1350280)[<img alt="Company of Heroes 2 - Ardennes Assault" src="https://steamcdn-a.akamaihd.net/steam/apps/317850/library_600x900.jpg" width="150">](https://store.steampowered.com/app/317850)[<img alt="Renegade Grounds: Episode 2" src="https://steamcdn-a.akamaihd.net/steam/apps/1204280/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1204280)[<img alt="Heroine's Quest: The Herald of Ragnarok" src="https://steamcdn-a.akamaihd.net/steam/apps/283880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/283880)[<img alt="Ghostrunner" src="https://steamcdn-a.akamaihd.net/steam/apps/1139900/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1139900)
 
-Elapsed time: 0.04 s
-
-Query:
-
-[<img alt="Artifact" src="https://steamcdn-a.akamaihd.net/steam/apps/583950/library_600x900.jpg" width="150">](https://store.steampowered.com/app/583950)
-
-
-[<img alt="Artifact" src="https://steamcdn-a.akamaihd.net/steam/apps/583950/library_600x900.jpg" width="150">](https://store.steampowered.com/app/583950)[<img alt="Monster Collector" src="https://steamcdn-a.akamaihd.net/steam/apps/1423090/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1423090)[<img alt="My Jigsaw Adventures - A Lost Story" src="https://steamcdn-a.akamaihd.net/steam/apps/1297230/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1297230)[<img alt="Craft In Abyss" src="https://steamcdn-a.akamaihd.net/steam/apps/1255050/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1255050)[<img alt="Gloomy Eyes" src="https://steamcdn-a.akamaihd.net/steam/apps/1111620/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1111620)
-
-[<img alt="Troll Hunter VR" src="https://steamcdn-a.akamaihd.net/steam/apps/1234880/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1234880)[<img alt="Castle Explorer" src="https://steamcdn-a.akamaihd.net/steam/apps/531780/library_600x900.jpg" width="150">](https://store.steampowered.com/app/531780)[<img alt="Battlefield V" src="https://steamcdn-a.akamaihd.net/steam/apps/1238810/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1238810)[<img alt="My Jigsaw Adventures - Forgotten Destiny" src="https://steamcdn-a.akamaihd.net/steam/apps/1452130/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1452130)[<img alt="心境 VR / Mind VR Exploration" src="https://steamcdn-a.akamaihd.net/steam/apps/1383450/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1383450)
