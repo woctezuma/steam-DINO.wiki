@@ -22,8 +22,8 @@ For each game, find the 10 most similar games based on vertical store banners:
 ## Unique games
 
 Results linked below were obtained in the setting `ComplexB8`:
--   a [grid of unique games](Grid-of-Unique-Games),
--   for each unique game, display [the 1 most similar game](Unique-Games) based on vertical store banners.
+-   for each unique game, display [the 1 most similar game](Unique-Games) based on vertical store banners,
+-   a [grid of unique games](Grid-of-Unique-Games).
 
 [simple]: <https://github.com/facebookresearch/dino/blob/main/eval_knn.py>
 [complex]: <https://github.com/facebookresearch/dino/blob/main/eval_linear.py>
